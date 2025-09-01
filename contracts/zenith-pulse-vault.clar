@@ -1,7 +1,15 @@
-echo "# zenith-pulse-vault" >> README.md
-git init
-git add .
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://@github.com/dev-nanas/zenith-pulse-vault.git
-git push -u origin main
+
+;; zenith-pulse-vault
+;; <add a description here>
+
+;; constants
+;;
+
+;; data maps and vars
+;;
+
+;; private functions
+;;
+
+;; public functions
+;;
